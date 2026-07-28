@@ -146,10 +146,10 @@ export default function Home() {
           </p>
         </div>
 
-        <aside className="hero-signal" aria-label="Indicadores do programa">
-          <span>Jornada do Sucesso</span>
-          <strong>90</strong>
-          <small>dias de implantação orientada</small>
+        <aside className="hero-signal" aria-label="Professores do programa">
+          <span>Com os professores</span>
+          <strong className="hero-professor-names">Felipe + Leandro</strong>
+          <small>d’Ávila</small>
         </aside>
       </section>
 
@@ -358,7 +358,7 @@ export default function Home() {
         <div className="faculty-portrait">
           <img
             src="/hero-business-masters.png"
-            alt="Professor conduzindo uma formação executiva do Business Masters"
+            alt="Felipe e Leandro d’Ávila, professores do Business Masters"
             width="1792"
             height="1024"
           />

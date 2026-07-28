@@ -369,6 +369,14 @@ main {
   line-height: 1;
 }
 
+.hero-signal .hero-professor-names {
+  margin: 8px 0 5px;
+  color: var(--white);
+  font-size: 21px;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
 .proof-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(120px, 1fr)) 2fr;
