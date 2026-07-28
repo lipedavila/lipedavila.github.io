@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-labelledby="title desc">
+  <title id="title">AulaTotal Cognitive — matriz em salto</title>
+  <desc id="desc">Três módulos azul-marinho repousam no chão formando três posições de uma matriz dois por dois. O quarto módulo, turquesa, aparece no ar após saltar da posição superior direita.</desc>
+
+  <defs>
+    <style>
+      .wordmark { font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: 900; letter-spacing: -7px; }
+      .descriptor { font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: 700; letter-spacing: 30px; }
+      .tagline { font-family: Montserrat, Arial, Helvetica, sans-serif; font-weight: 700; letter-spacing: 7px; }
+    </style>
+
+    <radialGradient id="background" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.72" stop-color="#FBFDFE"/>
+      <stop offset="1" stop-color="#EEF3F7"/>
+    </radialGradient>
+
+    <linearGradient id="navyFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#163F79"/>
+      <stop offset="0.44" stop-color="#0B2C5F"/>
+      <stop offset="1" stop-color="#061A3E"/>
+    </linearGradient>
+
+    <linearGradient id="navyEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0C2D62"/>
+      <stop offset="1" stop-color="#03132F"/>
+    </linearGradient>
+
+    <linearGradient id="navyRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#88B7E8" stop-opacity="0.55"/>
+      <stop offset="0.25" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="0.7" stop-color="#2E6FB4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.20"/>
+    </linearGradient>
+
+    <linearGradient id="cyanFace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4BE7EA"/>
+      <stop offset="0.5" stop-color="#13C7CD"/>
+      <stop offset="1" stop-color="#0696A6"/>
+    </linearGradient>
+
+    <linearGradient id="cyanEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#079EAB"/>
+      <stop offset="1" stop-color="#046377"/>
+    </linearGradient>
+
+    <linearGradient id="cyanRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9FFFF" stop-opacity="0.90"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#76F5F5" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="wordmarkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123C76"/>
+      <stop offset="1" stop-color="#061A3E"/>
+    </linearGradient>
+
+    <filter id="floorShadow" x="-40%" y="-80%" width="180%" height="260%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <filter id="cyanGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <symbol id="groundTile" viewBox="0 0 220 205">
+      <rect x="0" y="18" width="220" height="180" rx="22" fill="url(#navyEdge)"/>
+      <rect x="0" y="0" width="220" height="180" rx="22" fill="url(#navyFace)"/>
+      <rect x="4" y="4" width="212" height="172" rx="19" fill="none" stroke="url(#navyRim)" stroke-width="4"/>
+      <path d="M21 10 H192 Q207 10 211 24 C160 13 72 17 15 43 Q8 24 21 10Z" fill="#FFFFFF" opacity="0.075"/>
+    </symbol>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#background)"/>
+
+  <!-- sombra global da composição no chão -->
+  <ellipse cx="565" cy="610" rx="335" ry="72" fill="#06152E" opacity="0.12" filter="url(#floorShadow)"/>
+
+  <!-- três módulos repousando no plano do chão -->
+  <g>
+    <g transform="translate(352 344) skewX(-18) scale(1 .60)">
+      <use xlink:href="#groundTile" width="220" height="205"/>
+    </g>
+    <g transform="translate(304 488) skewX(-18) scale(1 .60)">
+      <use xlink:href="#groundTile" width="220" height="205"/>
+    </g>
+    <g transform="translate(554 488) skewX(-18) scale(1 .60)">
+      <use xlink:href="#groundTile" width="220" height="205"/>
+    </g>
+  </g>
+
+  <!-- sombra deixada pelo módulo que saltou da posição superior direita -->
+  <ellipse cx="676" cy="456" rx="92" ry="28" fill="#00C3C9" opacity="0.15" filter="url(#cyanGlow)"/>
+  <ellipse cx="676" cy="456" rx="66" ry="17" fill="#071A3A" opacity="0.14" filter="url(#floorShadow)"/>
+
+  <!-- trajetória do salto, partindo exatamente da quarta posição da matriz -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M664 445 C687 399 718 337 764 287" stroke="#D9FFFF" stroke-width="18" opacity="0.85"/>
+    <path d="M666 444 C690 394 720 339 770 282" stroke="#13C7CD" stroke-width="8" filter="url(#cyanGlow)"/>
+    <path d="M697 447 C716 401 746 350 791 309" stroke="#0DAEBA" stroke-width="5" opacity="0.78"/>
+    <path d="M635 447 C657 408 680 374 709 345" stroke="#53E9E9" stroke-width="4" opacity="0.62"/>
+  </g>
+
+  <!-- módulo em voo: já separado da matriz e levemente erguido -->
+  <g transform="translate(812 224) rotate(12)">
+    <rect x="-105" y="-91" width="210" height="210" rx="26" fill="url(#cyanEdge)"/>
+    <rect x="-105" y="-105" width="210" height="210" rx="26" fill="url(#cyanFace)"/>
+    <rect x="-100" y="-100" width="200" height="200" rx="22" fill="none" stroke="url(#cyanRim)" stroke-width="5"/>
+    <path d="M-77 -93 H69 Q89 -93 95 -73 C39 -88 -32 -78 -94 -39 V-75 Q-94 -93 -77 -93Z" fill="#FFFFFF" opacity="0.19"/>
+  </g>
+
+  <!-- sinais mínimos de movimento, sem poluir o símbolo -->
+  <g fill="none" stroke="#0EB5C1" stroke-linecap="round" filter="url(#cyanGlow)">
+    <path d="M742 166 C716 191 708 220 714 251" stroke-width="8"/>
+    <path d="M718 139 C678 176 664 218 673 263" stroke-width="7" opacity="0.78"/>
+    <path d="M925 217 C950 242 957 271 951 301" stroke-width="8"/>
+    <path d="M951 191 C991 228 1004 270 995 315" stroke-width="7" opacity="0.78"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="600" y="854" class="wordmark" font-size="158" text-anchor="middle" fill="#06152E" opacity="0.16" filter="url(#softBlur)">AulaTotal</text>
+  <text x="600" y="844" class="wordmark" font-size="158" text-anchor="middle" fill="url(#wordmarkFill)">AulaTotal</text>
+
+  <!-- descriptor -->
+  <text x="615" y="946" class="descriptor" font-size="63" text-anchor="middle" fill="#10B9C3">COGNITIVE</text>
+
+  <!-- assinatura -->
+  <g transform="translate(0 1027)">
+    <line x1="150" y1="0" x2="331" y2="0" stroke="#10B9C3" stroke-width="5" stroke-linecap="round"/>
+    <text x="600" y="10" class="tagline" font-size="27" text-anchor="middle" fill="#0A214A">FORMAÇÃO E CONTEÚDO</text>
+    <line x1="869" y1="0" x2="1050" y2="0" stroke="#10B9C3" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
