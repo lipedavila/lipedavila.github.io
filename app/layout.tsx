@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     "AulaTotal Cognitive",
   ],
   icons: {
-    icon: "/aulatotal-cognitive.svg",
-    shortcut: "/aulatotal-cognitive.svg",
+    icon: "/aulatotal-cognitive-logo.jpg",
+    shortcut: "/aulatotal-cognitive-logo.jpg",
   },
   openGraph: {
     title: "Business Masters — veja antes, decida melhor, mova o negócio",

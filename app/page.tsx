@@ -1,5 +1,4 @@
-const FORM_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSfOq1Yo3YMOaBsimtwx9VYhsy4091qGTrbfb9mSrh0aLmLtRQ/viewform?usp=header";
+import SignupForm from "./signup-form";
 
 const journey = [
   {
@@ -65,12 +64,13 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Business Masters — início">
-          <span className="brand-mark" aria-hidden="true">
-            <i />
-            <i />
-            <i />
-            <i />
-          </span>
+          <img
+            className="brand-logo"
+            src="/aulatotal-cognitive-logo.jpg"
+            alt=""
+            width="1086"
+            height="1448"
+          />
           <span className="brand-copy">
             <small>AulaTotal Cognitive</small>
             <strong>
@@ -86,12 +86,7 @@ export default function Home() {
           <a href="#professores">Professores</a>
         </nav>
 
-        <a
-          className="header-cta"
-          href={FORM_URL}
-          target="_blank"
-          rel="noreferrer"
-        >
+        <a className="header-cta" href="#cadastro">
           Começar agora
         </a>
       </header>
@@ -101,8 +96,8 @@ export default function Home() {
           <img
             src="/hero-business-masters.png"
             alt=""
-            width="1792"
-            height="1024"
+            width="1672"
+            height="941"
           />
         </div>
         <div className="hero-shade" />
@@ -126,14 +121,9 @@ export default function Home() {
             com mais clareza.
           </p>
           <div className="hero-actions">
-            <a
-              className="button button-primary"
-              href={FORM_URL}
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a className="button button-primary" href="#cadastro">
               Receber o e-book e começar
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">↓</span>
             </a>
             <a className="button button-ghost" href="#jornada">
               Conhecer a jornada
@@ -148,8 +138,8 @@ export default function Home() {
 
         <aside className="hero-signal" aria-label="Professores do programa">
           <span>Com os professores</span>
-          <strong className="hero-professor-names">Felipe + Leandro</strong>
-          <small>d’Ávila</small>
+          <strong className="hero-professor-names">Leandro + Felipe</strong>
+          <small>d&apos;Avila</small>
         </aside>
       </section>
 
@@ -167,10 +157,50 @@ export default function Home() {
           <span>certificáveis</span>
         </div>
         <div>
-          <strong>364</strong>
+          <strong>82</strong>
           <span>páginas no livro-base</span>
         </div>
         <p>Veja antes. Decida melhor. Mova o negócio.</p>
+      </section>
+
+      <section className="access-section section" id="cadastro">
+        <div className="access-visual">
+          <div className="access-image-frame">
+            <img
+              src="/jornada-business-masters.png"
+              alt="Leandro e Felipe d'Avila na Jornada do Sucesso Business Masters"
+              width="549"
+              height="476"
+            />
+          </div>
+          <div className="access-benefits" aria-label="Materiais liberados">
+            <div>
+              <strong>82</strong>
+              <span>páginas no e-book</span>
+            </div>
+            <div>
+              <strong>1</strong>
+              <span>aula de abertura em áudio</span>
+            </div>
+            <div>
+              <strong>0</strong>
+              <span>custo para começar</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="access-copy">
+          <div className="section-kicker section-kicker-dark">
+            Seu primeiro passo
+          </div>
+          <h2>Receba o e-book e a aula de abertura.</h2>
+          <p className="access-lead">
+            Preencha seus dados uma única vez. O cadastro é processado em
+            bastidor e os dois materiais são liberados aqui mesmo para ouvir ou
+            baixar.
+          </p>
+          <SignupForm />
+        </div>
       </section>
 
       <section className="section section-light" id="metodo">
@@ -357,17 +387,17 @@ export default function Home() {
       <section className="faculty-section" id="professores">
         <div className="faculty-portrait">
           <img
-            src="/hero-business-masters.png"
-            alt="Felipe e Leandro d’Ávila, professores do Business Masters"
-            width="1792"
-            height="1024"
+            src="/jornada-business-masters.png"
+            alt="Leandro e Felipe d'Avila, professores do Business Masters"
+            width="549"
+            height="476"
           />
         </div>
         <div className="faculty-copy">
           <div className="section-kicker section-kicker-dark">
             Experiência real, método explícito
           </div>
-          <h2>Felipe e Leandro d’Ávila.</h2>
+          <h2>Leandro e Felipe d&apos;Avila.</h2>
           <p className="faculty-lead">
             Duas perspectivas complementares para conectar pesquisa, gestão,
             execução e formação empresarial.
@@ -375,13 +405,13 @@ export default function Home() {
           <div className="faculty-names">
             <article>
               <span>01</span>
-              <h3>Felipe d’Ávila</h3>
-              <p>Pesquisa, estratégia e arquitetura cognitiva do método.</p>
+              <h3>Leandro d&apos;Avila</h3>
+              <p>Gestão aplicada, ensino executivo e implantação empresarial.</p>
             </article>
             <article>
               <span>02</span>
-              <h3>Leandro d’Ávila</h3>
-              <p>Gestão aplicada, ensino executivo e implantação empresarial.</p>
+              <h3>Felipe d&apos;Avila</h3>
+              <p>Pesquisa, estratégia e arquitetura cognitiva do método.</p>
             </article>
           </div>
           <p className="faculty-note">
@@ -435,28 +465,23 @@ export default function Home() {
           <span>Turma fundadora</span>
           <h2>O próximo nível começa com uma leitura honesta do negócio.</h2>
           <p>
-            Cadastre-se para receber o e-book da Jornada do Sucesso e dar o
-            primeiro passo para organizar suas decisões.
+            Cadastre-se para receber o e-book e a aula de abertura da Jornada
+            do Sucesso e dar o primeiro passo para organizar suas decisões.
           </p>
         </div>
-        <a
-          className="button button-primary final-button"
-          href={FORM_URL}
-          target="_blank"
-          rel="noreferrer"
-        >
+        <a className="button button-primary final-button" href="#cadastro">
           Quero começar agora
-          <span aria-hidden="true">↗</span>
+          <span aria-hidden="true">↑</span>
         </a>
       </section>
 
       <footer>
         <div className="footer-brand">
           <img
-            src="/aulatotal-cognitive.svg"
+            src="/aulatotal-cognitive-logo.jpg"
             alt="AulaTotal Cognitive"
-            width="1200"
-            height="1200"
+            width="1086"
+            height="1448"
           />
           <div>
             <strong>Business Masters</strong>
@@ -470,9 +495,7 @@ export default function Home() {
         <div className="footer-links">
           <a href="#inicio">Início</a>
           <a href="#programa">Programa</a>
-          <a href={FORM_URL} target="_blank" rel="noreferrer">
-            Cadastro
-          </a>
+          <a href="#cadastro">Cadastro</a>
         </div>
       </footer>
     </main>
