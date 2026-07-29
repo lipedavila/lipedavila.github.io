@@ -30,10 +30,7 @@ jobs:
           cache: npm
 
       - name: Install dependencies
-        # npm 10 on Linux resolves two WASM build helpers that npm 11 on
-        # Windows omits from the lockfile. The install remains lockfile-led,
-        # but is allowed to complete those platform-specific optional entries.
-        run: npm install --ignore-scripts --no-audit --no-fund
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Test
         run: npm test
